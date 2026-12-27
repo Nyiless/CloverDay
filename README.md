@@ -30,13 +30,21 @@ Running late? Choose **I overslept**, enter when you can begin, and review the r
 Open **Gym** to plan your week. Select a day to schedule a routine or mark a rest day. On desktop, you can drag a routine or session onto a day. The scheduling form checks every occurrence before it saves anything and suggests another time for conflicts.
 
 - **Routines** includes seven templates and a builder with reordering, notes, sets, reps, weight, duration, and rest intervals. The estimate uses four seconds per rep unless you specify a duration.
-- **Library** includes 697 exercises with paired photos. Combine filters, save favorites, and choose **Add to workout**. Some source records omit secondary muscles, which the exercise cards flag.
+- **Library** includes 697 exercises with paired photos and 27 additional exercises with movement diagrams. Combine filters, save favorites, and choose **Add to workout**. Some source records omit secondary muscles, which the exercise cards flag.
 - **Quick start** opens a session. Record each set, adjust rest, or pause and return later. If you leave the view while the clock is running, it keeps counting.
 - **Progress** shows session history, past notes, records, and an interactive weekly chart. Select a day to filter the history.
 
 Scheduled workouts appear in Home and Calendar. Each session keeps a copy of the routine as it was when scheduled. Edits to the original routine apply to future bookings.
 
 ![Gym dashboard](Gym-preview.png)
+
+## Workout presets
+
+Open **Gym → Presets** to choose from 18 training days, two locations and three levels. Pick a workout to start, schedule, shorten or customize. Open a scheduled session on Home to switch locations while keeping its start time. Check the equipment list before starting and follow the supervision guidance.
+
+**Weekly schedules** combines nine adjustable workout weeks with daily calendar blocks for school, study, work and weekends. The planner suggests an empty week. Review dates and times before adding the week.
+
+![Workout presets](Workout-presets.png)
 
 ## Appearance
 
@@ -56,5 +64,6 @@ CloverDay saves entries in the current browser’s local storage. Keep using the
 - Exercise steps and photos are adapted from [Free Exercise DB](https://github.com/yuhonas/free-exercise-db). The app uses Cormorant Garamond, DM Sans, and Lucide icons. See [third-party notices](Licenses.txt) for their licenses.
 
 CloverDay is available under the [MIT License](LICENSE).
+
 
 
